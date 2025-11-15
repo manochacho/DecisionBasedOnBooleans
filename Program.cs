@@ -8,10 +8,6 @@ var q2 = Console.ReadLine().Trim();
 Console.WriteLine("Do you have problems with the assignment?");
 var q3 = Console.ReadLine().Trim();
 
-static bool FromString(string str) {
-    return Convert.ToBoolean(Enum.Parse(typeof(BooleanAliases), str));
-}
-
 // sørger for summen basseres på BooleanAliases fra enum liste og convertes till int for at lægge tallene sammen
 var sum = (int)Enum.Parse(typeof(BooleanAliases), q1) +
           (int)Enum.Parse(typeof(BooleanAliases), q2) +
